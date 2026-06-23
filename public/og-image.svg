@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F8FAFC"/>
+  <circle cx="230" cy="120" r="220" fill="#60A5FA" opacity=".22"/>
+  <circle cx="1020" cy="90" r="260" fill="#2563EB" opacity=".16"/>
+  <rect x="110" y="92" width="980" height="446" rx="48" fill="#FFFFFF" stroke="#DBE4F0"/>
+  <text x="170" y="215" font-family="Inter, Arial, sans-serif" font-size="74" font-weight="800" fill="#0F172A">PixelShrink</text>
+  <text x="174" y="278" font-family="Inter, Arial, sans-serif" font-size="30" fill="#475569">Compress images instantly. 100% Private.</text>
+  <rect x="170" y="338" width="240" height="74" rx="37" fill="#2563EB"/>
+  <text x="218" y="385" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#FFFFFF">Start compressing</text>
+  <rect x="650" y="166" width="300" height="260" rx="30" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <path d="M707 350l75-82 58 62 37-46 55 66H707Z" fill="#2563EB"/>
+  <circle cx="879" cy="229" r="33" fill="#60A5FA"/>
+</svg>
